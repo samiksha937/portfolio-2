@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magic/1.1.0/magic.min.css" integrity="sha512-5KJYgPF7pe0cdJAg/9X6UdHE5cN9fqjjIi8ASyIqlcsKZdHVouNRcweLGEdtrIJJxMn+GqwJBjAurCjWOvEdJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magic/1.1.0/magic.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" integrity="sha512-c42qTSw/wPZ3/5LBzD+Bw5f7bSF2oxou6wEb+I/lqeaKV5FDIfMvvRp772y4jcJLKuGUOpbJMdg/BTl50fJYAw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<!-- AOS CSS -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+<!-- AOS JS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/particlesjs/2.2.3/particles.min.js" integrity="sha512-jq8sZI0I9Og0nnZ+CfJRnUzNSDKxr/5Bvha5bn7AHzTnRyxUfpUArMzfH++mwE/hb2efOo1gCAgI+1RMzf8F7g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+</head>
+<body>
+    <!-- navbar -->
+<nav class="sticky grid grid-cols-1 sm:grid-cols-4 border-2 rounded-full text-blue-700 gap-4 sm:gap-10 lg:gap-20 mx-4 sm:mx-10 lg:mx-40 p-2 sm:p-4 font-bold">
+  <a class="magictime animate__shakeX mx-auto bg-white px-3 py-2 rounded" href="#about">About</a>
+  <a class="magictime animate__shakeY mx-auto bg-white px-3 py-2 rounded" href="#skills">Skill</a>
+  <a class="magictime animate__shakeX mx-auto bg-white px-3 py-2 rounded" href="#projects">Project</a>
+  <a class="magictime animate__shakeY mx-auto bg-white px-3 py-2 rounded" href="#contact">Contact</a>
+</nav>
+
+<!-- hero -->
+<div id="hero" class="bg-blue-400 mt-2 p-5 grid grid-cols-1 md:grid-cols-2 items-center rounded-3xl min-h-screen">
+  
+  <!-- Left Side: Image -->
+  <div class="flex justify-center p-4">
+    <img class="max-h-100 w-auto rounded-xl shadow-lg" src="samiksha.jpeg" alt="Samiksha Sharma">
+  </div>
+
+  <!-- Right Side: Text -->
+  <div data-aos="flip-left" class="text-white text-center md:text-left px-4">
+    <h5 id="typed2" class="font-bold text-3xl sm:text-4xl lg:text-6xl">SAMIKSHA SHARMA</h5>
+    <h2 id="typed3" class="mt-4 text-xl sm:text-2xl lg:text-4xl bg-white text-blue-400 inline-block px-4 py-2 rounded-lg"></h2>
+  </div>
+  
+</div>
+
+<!-- about -->
+<div id="about" class="bg-blue-300 mt-5 text-center py-8 px-4 sm:px-8 lg:px-20">
+  
+  <!-- Heading -->
+  <div class="text-white mt-2 border-2 p-2 bg-blue-400 rounded-lg">
+    <h2 class="bg-white text-blue-400 px-6 py-3 mx-auto rounded-full text-2xl sm:text-3xl lg:text-4xl font-bold w-fit">
+      About Me
+    </h2>
+  </div>
+
+  <!-- Content -->
+  <div class="bg-white mt-8 border-2 rounded-lg p-6 sm:p-10 lg:p-14 text-center shadow-lg max-w-5xl mx-auto">
+    <i class="fa-solid fa-quote-left text-blue-400 text-2xl"></i>
+    
+    <p data-aos="flip-left"
+       data-aos-easing="ease-out-cubic"
+       data-aos-duration="2000"
+       class="text-base sm:text-lg lg:text-2xl leading-relaxed mt-4">
+       
+      Hi, I'm <b>Samiksha Sharma</b>, an aspiring Full Stack Web Developer currently learning the <b>MERN stack</b>.
+      Born and brought up in Lucknow, I completed my higher education at City Convent Inter College (ISC board) 
+      with the subjects <b>PCB + Computer Applications</b> as major and am currently pursuing a 
+      <b>Bachelor of Computer Applications (BCA)</b> from Modern Girls College of Professional Studies, affiliated with Lucknow University.
+
+      <br><br>
+      I have learned several programming languages including 
+      <b>Java, Advance Java, Python, C, C++, HTML, CSS, JavaScript, and Tailwind CSS</b>. 
+      As part of my academic curriculum, I completed a minor project titled 
+      <i>"Marketplace for Selling UI/UX Designs"</i>.
+
+      <br><br>
+      Along with technical skills, I possess strong soft skills like communication, teamwork, leadership, eye contact, 
+      body posture, and gestures. Apart from academics, I hold special interest in fields like yoga, 
+      watching sports (especially cricket analysis), and content writing.
+    </p>
+    
+    <i class="fa-solid fa-quote-right text-blue-400 text-2xl mt-4"></i>
+  </div>
+  
+</div>
+
+
+<!-- Career -->
+<section id="career" class="bg-white mt-12">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    <!-- Heading -->
+    <h2 class="bg-blue-400 text-white font-semibold text-2xl sm:text-3xl lg:text-4xl py-4 px-6 rounded-md text-center">
+      Career
+    </h2>
+
+    <!-- Grid -->
+    <div
+      data-aos="fade-right"
+      data-aos-offset="300"
+      data-aos-easing="ease-in-sine"
+      class="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-4 gap-6 mt-6"
+    >
+      <!-- Card 1 -->
+      <article class="bg-white p-5 rounded-lg shadow-lg transform transition duration-300 hover:scale-105">
+        <h3 class="underline font-bold text-lg">HIGHER EDUCATION</h3>
+        <p class="mt-3">City Convent Inter College</p>
+        <p class="text-sm text-gray-600">(I.S.C. board)</p>
+      </article>
+
+      <!-- Card 2 -->
+      <article
+        data-aos="fade-up"
+        data-aos-offset="300"
+        data-aos-easing="ease-in-sine"
+        class="bg-white p-5 rounded-lg shadow-lg transform transition duration-300 hover:scale-105"
+      >
+        <h3 class="underline font-bold text-lg">COLLEGE</h3>
+        <p class="mt-3">MODERN GIRLS COLLEGE OF PROFESSIONAL STUDIES</p>
+        <p class="text-sm"><b>LUCKNOW UNIVERSITY</b></p>
+      </article>
+
+      <!-- Card 3 -->
+      <article
+        data-aos="fade-down"
+        data-aos-offset="300"
+        data-aos-easing="ease-in-sine"
+        class="bg-white p-5 rounded-lg shadow-lg transform transition duration-300 hover:scale-105"
+      >
+        <h3 class="underline font-bold text-lg">TRAINING 1</h3>
+        <p class="mt-3 underline">FRONTEND DEVELOPMENT</p>
+      </article>
+
+      <!-- Card 4 -->
+      <article
+        data-aos="fade-left"
+        data-aos-offset="300"
+        data-aos-easing="ease-in-sine"
+        class="bg-white p-5 rounded-lg shadow-lg transform transition duration-300 hover:scale-105"
+      >
+        <h3 class="underline font-bold text-lg">TRAINING 2</h3>
+        <p class="mt-3 underline">FULL STACK WEB DEVELOPMENT</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+<!-- skills -->
+<section id="skills" class="w-full bg-blue-400 rounded-t-full py-12 px-4 sm:px-8 lg:px-16 text-white mt-5 rounded shadow-xl">
+  <!-- Section Heading -->
+  <h2 class="text-center text-blue-400 bg-white h-15 rounded-full w-full mx-auto text-3xl sm:text-4xl font-bold underline mb-10">
+    SKILLS
+  </h2>
+
+  <!-- Skills Grid -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mx-auto">
+    
+    <!-- Technical Skills -->
+    <div data-aos="fade-down" class="skill border p-4 rounded-b-full shadow bg-opacity-20 bg-white text-blue-400 h-auto text-center hover:scale-105 transition-transform">
+      <i class="fa-regular fa-thumbs-up text-3xl mb-3"></i>
+      <h4 class="font-bold text-2xl underline mb-2">TECHNICAL SKILLS</h4>
+      <ul class="space-y-1 text-xl">
+        <li>Java</li>
+        <li>Advance Java</li>
+        <li>C, C++</li>
+        <li>Python</li>
+        <li>HTML, CSS</li>
+        <li>Tailwind CSS</li>
+      </ul>
+    </div>
+
+    <!-- Tools & Platforms -->
+    <div data-aos="fade-down" class="skill border p-4 rounded-b-full shadow bg-opacity-20 bg-white text-blue-400 h-auto text-center hover:scale-105 transition-transform">
+      <i class="fa-regular fa-thumbs-up text-3xl mb-3"></i>
+      <h4 class="font-bold text-2xl underline mb-2">TOOLS & PLATFORMS</h4>
+      <ul class="space-y-1 text-xl">
+        <li>Canva</li>
+        <li>MS Word</li>
+        <li>PowerPoint</li>   
+        <li>Visual Studio Code</li>
+      </ul>
+    </div>
+
+    <!-- Soft Skills -->
+    <div data-aos="fade-left" class="skill border p-4 rounded-b-full shadow bg-opacity-20 bg-white text-blue-400 h-auto text-center hover:scale-105 transition-transform">
+      <i class="fa-regular fa-thumbs-up text-3xl mb-3"></i>
+      <h4 class="font-bold text-2xl underline mb-2">SOFT SKILLS</h4>
+      <ul class="space-y-1 text-xl">
+        <li>Time Management</li>
+        <li>Communication Skills</li>
+        <li>Body Posture & Eye Contact</li>
+        <li>Team Collaboration</li>
+        <li>Leadership</li>
+      </ul>
+    </div>
+
+    <!-- Web Development -->
+    <div data-aos="fade-right" class="skill border p-4 rounded-t-full shadow bg-opacity-20 bg-white text-blue-400 h-auto text-center hover:scale-105 transition-transform">
+      <i class="fa-regular fa-thumbs-up text-3xl mb-3"></i>
+      <h4 class="font-bold text-2xl underline mb-2">WEB DEVELOPMENT</h4>
+      <ul class="space-y-1 text-xl">
+        <li>HTML, CSS</li>
+        <li>Tailwind CSS</li>
+        <li>React.js</li>
+      </ul>
+    </div>
+
+    <!-- Language Proficiency -->
+    <div data-aos="fade-up" class="skill border p-4 rounded-t-full shadow bg-opacity-20 bg-white text-blue-400 h-auto text-center hover:scale-105 transition-transform">
+      <i class="fa-regular fa-thumbs-up text-3xl mb-3"></i>
+      <h4 class="font-bold text-2xl underline mb-2">LANGUAGE PROFICIENCY</h4>
+      <ul class="space-y-1 text-xl">
+        <li>Hindi</li>
+        <li>English</li>
+      </ul>
+    </div>
+
+    <!-- Summer Training --> 
+    <div data-aos="fade-left" class="skill border p-4 rounded-t-full shadow bg-opacity-20 bg-white text-blue-400 h-auto text-center hover:scale-105 transition-transform">
+      <i class="fa-regular fa-thumbs-up text-3xl mb-3"></i>
+      <h4 class="font-bold text-2xl underline mb-2">TRAINING</h4>
+      <ul class="space-y-1 text-xl">
+        <li>Frontend Development</li>
+      </ul>
+    </div>
+    
+  </div>
+</section>
+
+<!-- projects -->
+<!-- Projects Section -->
+<div id="projects" class="bg-blue-400 mt-9 w-full py-10 px-4">
+  <h3 class="text-2xl font-bold underline bg-white rounded-full w-fit px-6 mx-auto mt-4 text-blue-600 h-10 flex items-center justify-center">
+    PROJECTS
+  </h3>
+  
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+    
+    <!-- Project 1 -->
+    <div data-aos="fade-up" class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+      <img class="w-full h-48 object-cover" src="chatui.png" alt="Chat Interface">
+      <div class="p-4">
+        <h3 class="text-blue-900 text-lg font-bold">Chat Interface</h3>
+        <h5 class="text-white text-sm bg-blue-900 px-2 py-1 rounded text-center mt-2">
+          Web | React | Interface Design
+        </h5>
+        <a class="block mt-3 text-sm text-purple-600 hover:text-red-300" target="_blank" href="#">Read more</a>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div data-aos="fade-down" class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+      <img class="w-full h-48 object-cover" src="landingpage.jpeg" alt="Landing Page">
+      <div class="p-4">
+        <h3 class="text-blue-900 text-lg font-bold">Landing Page</h3>
+        <h5 class="text-white text-sm bg-blue-900 px-2 py-1 rounded text-center mt-2">
+          Web | React | Home Page Design
+        </h5>
+        <a class="block mt-3 text-sm text-purple-600 hover:text-red-300" target="_blank" href="#">Read more</a>
+      </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div data-aos="fade-up" class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+      <img class="w-full h-48 object-cover" src="marketplace.jpg" alt="Marketplace">
+      <div class="p-4">
+        <h3 class="text-blue-900 text-lg font-bold">Marketplace for UI/UX Designs</h3>
+        <h5 class="text-white text-sm bg-blue-900 px-2 py-1 rounded text-center mt-2">
+          Web | React | Interface Design
+        </h5>
+        <a class="block mt-3 text-sm text-purple-600 hover:text-red-300" target="_blank" href="#">Read more</a>
+      </div>
+    </div>
+
+    <!-- Project 4 -->
+    <div data-aos="fade-down" class="bg-white rounded-lg shadow-lg overflow-hidden transform transition duration-300 hover:scale-105">
+      <img class="w-full h-48 object-cover" src="todo.png" alt="To-Do List">
+      <div class="p-4">
+        <h3 class="text-blue-900 text-lg font-bold">To-do List Interface</h3>
+        <h5 class="text-white text-sm bg-blue-900 px-2 py-1 rounded text-center mt-2">
+          Web | React | Interface Design
+        </h5>
+        <a class="block mt-3 text-sm text-purple-600 hover:text-red-300" target="_blank" href="#">Read more</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- contact -->
+ <div id="contact" data-aos="zoom-in-right" class="bg-white border-2 mt-8 text-blue-400">
+  
+  <!-- Header -->
+  <div class="bg-blue-300 py-5">
+    <h2 class="w-fit px-10 py-3 rounded-full mx-auto bg-white font-bold underline uppercase text-3xl sm:text-4xl text-center">
+      Contact
+    </h2>
+  </div>
+
+  <!-- Content -->
+  <div class="bg-blue-300 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 px-6">
+      
+      <!-- Contact Form -->
+      <div class="bg-white p-6 rounded-lg shadow-lg">
+        <form action="" method="POST" class="contact-form text-lg grid grid-cols-1 gap-5 font-bold">
+          
+          <label>
+            Name:
+            <input class="border-2 font-semibold w-full p-2 mt-2 text-center" type="text" name="name" placeholder="Your Name..." required />
+          </label>
+
+          <label>
+            Email:
+            <input class="border-2 font-semibold w-full p-2 mt-2 text-center" type="email" name="_replyto" placeholder="Your Email..." required />
+          </label>
+
+          <label>
+            Subject:
+            <input class="border-2 font-semibold w-full p-2 mt-2 text-center" type="text" name="subject" placeholder="Subject..." />
+          </label>
+
+          <!-- Uncomment if you want a message box -->
+          <!--
+          <label>
+            Message:
+            <textarea class="border-2 font-semibold w-full p-2 mt-2 text-center" name="message" rows="5" placeholder="Your Message..." required></textarea>
+          </label>
+          -->
+
+          <button class="bg-blue-900 rounded-full text-white py-2 px-6 hover:bg-blue-700 transition duration-300" type="submit">
+            SUBMIT
+          </button>
+        </form>
+      </div>
+
+      <!-- Quote -->
+      <div class="bg-white p-6 rounded-lg shadow-lg flex items-center justify-center text-center">
+        <h5 class="text-blue-400 text-2xl sm:text-3xl md:text-4xl leading-relaxed">
+          "Ideas start with a conversation. <br> Let’s talk!"
+        </h5>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- footer -->
+ <footer class="bg-blue-500 mt-5 text-white py-10">
+  
+  <!-- Copyright -->
+  <h3 class="text-2xl font-semibold text-center">
+    &copy; All rights reserved by <br class="sm:hidden">
+    SAMIKSHA SHARMA
+  </h3>
+
+  <!-- Social Links -->
+  <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8 text-center text-xl">
+    <div>
+      <h4>
+        <i class="fa-brands fa-linkedin"></i> Linkedin <br>
+        Samiksha Sharma
+      </h4>
+    </div>
+    <div>
+      <h4>
+        X: <br>
+        Samiksha
+      </h4>
+    </div>
+    <div>
+      <h4>
+        <i class="fa-brands fa-threads"></i> Threads <br>
+        Sam96
+      </h4>
+    </div>
+  </div>
+
+</footer>
+
+
+
+
+
+<script>
+  AOS.init();
+  once:false
+
+</script>
+<script>
+var typed3 = new Typed('#typed3', {
+    strings: ['I am a : <strong>Student</strong>', 'I am a: <strong>FRONTEND DEVELOPER</strong>:<br> pursuing <strong>FULL-STACK</strong>'],
+    typeSpeed: 50,
+    backSpeed: 10,
+    smartBackspace: true, // this is a default
+    loop: true,
+    showCursor: false
+  });
+</script>
+<script>
+    var typed2 = new Typed('#typed2', {
+    strings: ['<strong>SAMIKSHA SHARMA</strong>'],
+    typeSpeed: 100,
+    backSpeed: 50,
+    fadeOut: true,
+    loop: true,
+    showCursor: false
+  });
+    
+</script>
+
+</body>
+</html>
